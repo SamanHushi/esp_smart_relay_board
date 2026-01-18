@@ -38,3 +38,24 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# ESPHome secrets (DO NOT COMMIT!)
+secrets.yaml
+.esphome/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,98 @@
+# ESP Smart Relay Board - Minimal Configuration Example
+# This is a simplified version for beginners or testing
+
+esphome:
+  name: esp-relay-simple
+  platform: ESP32
+  board: esp32dev
+
+# WiFi - Use your network credentials
+wifi:
+  ssid: "YourWiFiName"
+  password: "YourWiFiPassword"
+  
+  # Fallback hotspot if WiFi fails
+  ap:
+    ssid: "ESP-Relay-Setup"
+    password: "12345678"
+
+# Web interface for easy access
+web_server:
+  port: 80
+
+# Enable logging
+logger:
+
+# Enable Home Assistant API (optional)
+api:
+
+# Enable OTA updates
+ota:
+
+# I2C for current sensors
+i2c:
+  sda: GPIO21
+  scl: GPIO22
+  scan: true
+
+# =============================================================================
+# MINIMAL EXAMPLE - 2 Channels with Current Sensing
+# Expand this to all 12 channels once tested
+# =============================================================================
+
+# Relay switches
+switch:
+  # 5V Channel 1
+  - platform: gpio
+    pin: GPIO13
+    name: "5V Device 1"
+    id: relay_ch1
+
+  # 5V Channel 2
+  - platform: gpio
+    pin: GPIO12
+    name: "5V Device 2"
+    id: relay_ch2
+
+# Current sensors
+sensor:
+  # Channel 1 current sensor
+  - platform: ina219
+    address: 0x40
+    shunt_resistance: 0.1 ohm
+    current:
+      name: "Device 1 Current"
+    power:
+      name: "Device 1 Power"
+    update_interval: 2s
+
+  # Channel 2 current sensor
+  - platform: ina219
+    address: 0x41
+    shunt_resistance: 0.1 ohm
+    current:
+      name: "Device 2 Current"
+    power:
+      name: "Device 2 Power"
+    update_interval: 2s
+
+  # WiFi signal
+  - platform: wifi_signal
+    name: "WiFi Signal"
+    update_interval: 60s
+
+# Emergency off button
+button:
+  - platform: template
+    name: "Emergency OFF"
+    on_press:
+      - switch.turn_off: relay_ch1
+      - switch.turn_off: relay_ch2
+
+# Instructions:
+# 1. Copy this file and save as 'simple_config.yaml'
+# 2. Update WiFi credentials above
+# 3. Flash to ESP32: esphome run simple_config.yaml
+# 4. Access web interface at: http://esp-relay-simple.local
+# 5. Test with low-power devices first (LEDs, small fans)
+# 6. Once working, expand to full 12-channel configuration

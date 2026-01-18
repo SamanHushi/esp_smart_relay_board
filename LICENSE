@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 ESP Smart Relay Board Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and hardware design files (the "Design"), to deal
+in the Design without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Design, and to permit persons to whom the Design is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Design.
+
+THE DESIGN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE DESIGN OR THE USE OR OTHER DEALINGS IN THE
+DESIGN.
+
+---
+
+DISCLAIMER:
+
+This hardware design is intended for educational and hobbyist purposes. 
+Users are responsible for ensuring compliance with local electrical codes 
+and safety regulations. The authors and contributors assume no liability 
+for any damage, injury, or loss resulting from the use of this design.
+
+Always follow proper safety precautions when working with electrical systems.
+If you are unsure about any aspect of the design or assembly, consult a 
+qualified electrician or electronics professional.
