@@ -1,0 +1,643 @@
+# ESP Smart Relay Board - ESPHome Configuration
+# This configuration file provides control and monitoring for the smart relay board
+
+esphome:
+  name: esp-smart-relay
+  comment: Smart relay board with current sensing
+  platform: ESP32
+  board: esp32dev
+
+# WiFi configuration
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  
+  # Enable fallback hotspot in case wifi connection fails
+  ap:
+    ssid: "ESP-Relay Fallback"
+    password: "relayboard123"
+
+# Enable captive portal for easy WiFi setup
+captive_portal:
+
+# Enable logging
+logger:
+  level: INFO
+
+# Enable Home Assistant API
+api:
+  encryption:
+    key: !secret api_encryption_key
+
+# Enable OTA updates
+ota:
+  password: !secret ota_password
+
+# Enable web server for direct access
+web_server:
+  port: 80
+
+# I2C bus configuration for current sensors
+i2c:
+  sda: GPIO21  # Default I2C SDA pin for ESP32
+  scl: GPIO22  # Default I2C SCL pin for ESP32
+  scan: true   # Scan for I2C devices on boot
+  frequency: 400kHz
+
+# Status LED (built-in LED on ESP32)
+status_led:
+  pin:
+    number: GPIO2
+    inverted: false
+
+# =============================================================================
+# 5V RELAY CHANNELS (8 channels)
+# =============================================================================
+
+# 5V Channel 1 - Relay Control
+switch:
+  - platform: gpio
+    pin: GPIO13
+    name: "5V Channel 1"
+    id: relay_5v_ch1
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+    on_turn_on:
+      - logger.log: "5V Channel 1 turned ON"
+    on_turn_off:
+      - logger.log: "5V Channel 1 turned OFF"
+
+  # 5V Channel 2 - Relay Control
+  - platform: gpio
+    pin: GPIO12
+    name: "5V Channel 2"
+    id: relay_5v_ch2
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 5V Channel 3 - Relay Control
+  - platform: gpio
+    pin: GPIO14
+    name: "5V Channel 3"
+    id: relay_5v_ch3
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 5V Channel 4 - Relay Control
+  - platform: gpio
+    pin: GPIO27
+    name: "5V Channel 4"
+    id: relay_5v_ch4
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 5V Channel 5 - Relay Control
+  - platform: gpio
+    pin: GPIO33
+    name: "5V Channel 5"
+    id: relay_5v_ch5
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 5V Channel 6 - Relay Control
+  - platform: gpio
+    pin: GPIO32
+    name: "5V Channel 6"
+    id: relay_5v_ch6
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 5V Channel 7 - Relay Control
+  - platform: gpio
+    pin: GPIO15
+    name: "5V Channel 7"
+    id: relay_5v_ch7
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 5V Channel 8 - Relay Control
+  - platform: gpio
+    pin: GPIO4
+    name: "5V Channel 8"
+    id: relay_5v_ch8
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+# =============================================================================
+# 12V RELAY CHANNELS (4 channels)
+# =============================================================================
+
+  # 12V Channel 1 - Relay Control
+  - platform: gpio
+    pin: GPIO26
+    name: "12V Channel 1"
+    id: relay_12v_ch1
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+    on_turn_on:
+      - logger.log: "12V Channel 1 turned ON"
+    on_turn_off:
+      - logger.log: "12V Channel 1 turned OFF"
+
+  # 12V Channel 2 - Relay Control
+  - platform: gpio
+    pin: GPIO25
+    name: "12V Channel 2"
+    id: relay_12v_ch2
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 12V Channel 3 - Relay Control
+  - platform: gpio
+    pin: GPIO17
+    name: "12V Channel 3"
+    id: relay_12v_ch3
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+  # 12V Channel 4 - Relay Control
+  - platform: gpio
+    pin: GPIO16
+    name: "12V Channel 4"
+    id: relay_12v_ch4
+    icon: "mdi:electric-switch"
+    restore_mode: RESTORE_DEFAULT_OFF
+
+# =============================================================================
+# CURRENT SENSORS (INA219) - One per channel
+# =============================================================================
+
+sensor:
+  # WiFi Signal Strength
+  - platform: wifi_signal
+    name: "ESP Relay WiFi Signal"
+    update_interval: 60s
+
+  # ESP32 Uptime
+  - platform: uptime
+    name: "ESP Relay Uptime"
+    update_interval: 60s
+
+  # =============================================================================
+  # 5V Channel Current Sensors
+  # =============================================================================
+
+  # 5V Channel 1 - Current Sensor
+  - platform: ina219
+    address: 0x40  # I2C address (default for INA219)
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch1 Current"
+      id: current_5v_ch1
+      accuracy_decimals: 3
+      unit_of_measurement: "A"
+      filters:
+        - throttle_average: 10s  # Average over 10 seconds
+    power:
+      name: "5V Ch1 Power"
+      id: power_5v_ch1
+      accuracy_decimals: 2
+      unit_of_measurement: "W"
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch1 Voltage"
+      id: voltage_5v_ch1
+      accuracy_decimals: 2
+    shunt_voltage:
+      name: "5V Ch1 Shunt Voltage"
+      internal: true  # Hide from UI, only for debugging
+    update_interval: 1s
+
+  # 5V Channel 2 - Current Sensor
+  - platform: ina219
+    address: 0x41  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch2 Current"
+      id: current_5v_ch2
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch2 Power"
+      id: power_5v_ch2
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch2 Voltage"
+    update_interval: 1s
+
+  # 5V Channel 3 - Current Sensor
+  - platform: ina219
+    address: 0x44  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch3 Current"
+      id: current_5v_ch3
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch3 Power"
+      id: power_5v_ch3
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch3 Voltage"
+    update_interval: 1s
+
+  # 5V Channel 4 - Current Sensor
+  - platform: ina219
+    address: 0x45  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch4 Current"
+      id: current_5v_ch4
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch4 Power"
+      id: power_5v_ch4
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch4 Voltage"
+    update_interval: 1s
+
+  # 5V Channel 5 - Current Sensor
+  - platform: ina219
+    address: 0x46  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch5 Current"
+      id: current_5v_ch5
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch5 Power"
+      id: power_5v_ch5
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch5 Voltage"
+    update_interval: 1s
+
+  # 5V Channel 6 - Current Sensor
+  - platform: ina219
+    address: 0x47  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch6 Current"
+      id: current_5v_ch6
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch6 Power"
+      id: power_5v_ch6
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch6 Voltage"
+    update_interval: 1s
+
+  # 5V Channel 7 - Current Sensor
+  - platform: ina219
+    address: 0x4A  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch7 Current"
+      id: current_5v_ch7
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch7 Power"
+      id: power_5v_ch7
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch7 Voltage"
+    update_interval: 1s
+
+  # 5V Channel 8 - Current Sensor
+  - platform: ina219
+    address: 0x4B  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "5V Ch8 Current"
+      id: current_5v_ch8
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "5V Ch8 Power"
+      id: power_5v_ch8
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "5V Ch8 Voltage"
+    update_interval: 1s
+
+  # =============================================================================
+  # 12V Channel Current Sensors
+  # =============================================================================
+
+  # 12V Channel 1 - Current Sensor
+  - platform: ina219
+    address: 0x48  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "12V Ch1 Current"
+      id: current_12v_ch1
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "12V Ch1 Power"
+      id: power_12v_ch1
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "12V Ch1 Voltage"
+      id: voltage_12v_ch1
+      accuracy_decimals: 2
+    update_interval: 1s
+
+  # 12V Channel 2 - Current Sensor
+  - platform: ina219
+    address: 0x49  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "12V Ch2 Current"
+      id: current_12v_ch2
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "12V Ch2 Power"
+      id: power_12v_ch2
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "12V Ch2 Voltage"
+      id: voltage_12v_ch2
+      accuracy_decimals: 2
+    update_interval: 1s
+
+  # 12V Channel 3 - Current Sensor
+  - platform: ina219
+    address: 0x4C  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "12V Ch3 Current"
+      id: current_12v_ch3
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "12V Ch3 Power"
+      id: power_12v_ch3
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "12V Ch3 Voltage"
+      id: voltage_12v_ch3
+      accuracy_decimals: 2
+    update_interval: 1s
+
+  # 12V Channel 4 - Current Sensor
+  - platform: ina219
+    address: 0x4D  # Different I2C address
+    shunt_resistance: 0.1 ohm
+    max_current: 3.2A
+    max_voltage: 26V
+    current:
+      name: "12V Ch4 Current"
+      id: current_12v_ch4
+      accuracy_decimals: 3
+      filters:
+        - throttle_average: 10s
+    power:
+      name: "12V Ch4 Power"
+      id: power_12v_ch4
+      accuracy_decimals: 2
+      filters:
+        - throttle_average: 10s
+    bus_voltage:
+      name: "12V Ch4 Voltage"
+      id: voltage_12v_ch4
+      accuracy_decimals: 2
+    update_interval: 1s
+
+  # =============================================================================
+  # Total Power Consumption (Template Sensor)
+  # =============================================================================
+
+  - platform: template
+    name: "Total Power Consumption"
+    id: total_power
+    unit_of_measurement: "W"
+    accuracy_decimals: 2
+    device_class: power
+    icon: "mdi:lightning-bolt"
+    lambda: |-
+      return id(power_5v_ch1).state + 
+             id(power_5v_ch2).state + 
+             id(power_5v_ch3).state + 
+             id(power_5v_ch4).state + 
+             id(power_5v_ch5).state + 
+             id(power_5v_ch6).state + 
+             id(power_5v_ch7).state + 
+             id(power_5v_ch8).state + 
+             id(power_12v_ch1).state + 
+             id(power_12v_ch2).state +
+             id(power_12v_ch3).state +
+             id(power_12v_ch4).state;
+    update_interval: 10s
+
+  # Total Current (Template Sensor)
+  - platform: template
+    name: "Total Current"
+    id: total_current
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    device_class: current
+    icon: "mdi:current-dc"
+    lambda: |-
+      return id(current_5v_ch1).state + 
+             id(current_5v_ch2).state + 
+             id(current_5v_ch3).state + 
+             id(current_5v_ch4).state + 
+             id(current_5v_ch5).state + 
+             id(current_5v_ch6).state + 
+             id(current_5v_ch7).state + 
+             id(current_5v_ch8).state + 
+             id(current_12v_ch1).state + 
+             id(current_12v_ch2).state +
+             id(current_12v_ch3).state +
+             id(current_12v_ch4).state;
+    update_interval: 10s
+
+# =============================================================================
+# TEXT SENSORS
+# =============================================================================
+
+text_sensor:
+  # ESPHome Version
+  - platform: version
+    name: "ESP Relay ESPHome Version"
+
+  # WiFi Info
+  - platform: wifi_info
+    ip_address:
+      name: "ESP Relay IP Address"
+    ssid:
+      name: "ESP Relay SSID"
+
+# =============================================================================
+# BINARY SENSORS (for monitoring relay states)
+# =============================================================================
+
+binary_sensor:
+  # ESP32 Status
+  - platform: status
+    name: "ESP Relay Status"
+
+# =============================================================================
+# BUTTONS (for manual control)
+# =============================================================================
+
+button:
+  # Restart button
+  - platform: restart
+    name: "ESP Relay Restart"
+
+  # Turn all relays OFF
+  - platform: template
+    name: "All Relays OFF"
+    icon: "mdi:power-off"
+    on_press:
+      - switch.turn_off: relay_5v_ch1
+      - switch.turn_off: relay_5v_ch2
+      - switch.turn_off: relay_5v_ch3
+      - switch.turn_off: relay_5v_ch4
+      - switch.turn_off: relay_5v_ch5
+      - switch.turn_off: relay_5v_ch6
+      - switch.turn_off: relay_5v_ch7
+      - switch.turn_off: relay_5v_ch8
+      - switch.turn_off: relay_12v_ch1
+      - switch.turn_off: relay_12v_ch2
+      - switch.turn_off: relay_12v_ch3
+      - switch.turn_off: relay_12v_ch4
+      - logger.log: "All relays turned OFF"
+
+  # Turn all 5V relays ON
+  - platform: template
+    name: "All 5V Relays ON"
+    icon: "mdi:power-on"
+    on_press:
+      - switch.turn_on: relay_5v_ch1
+      - switch.turn_on: relay_5v_ch2
+      - switch.turn_on: relay_5v_ch3
+      - switch.turn_on: relay_5v_ch4
+      - switch.turn_on: relay_5v_ch5
+      - switch.turn_on: relay_5v_ch6
+      - switch.turn_on: relay_5v_ch7
+      - switch.turn_on: relay_5v_ch8
+      - logger.log: "All 5V relays turned ON"
+
+  # Turn all 12V relays ON
+  - platform: template
+    name: "All 12V Relays ON"
+    icon: "mdi:power-on"
+    on_press:
+      - switch.turn_on: relay_12v_ch1
+      - switch.turn_on: relay_12v_ch2
+      - switch.turn_on: relay_12v_ch3
+      - switch.turn_on: relay_12v_ch4
+      - logger.log: "All 12V relays turned ON"
+
+# =============================================================================
+# INTERVAL ACTIONS (periodic checks)
+# =============================================================================
+
+interval:
+  # Check for overcurrent conditions every 5 seconds
+  - interval: 5s
+    then:
+      - lambda: |-
+          // Check if any channel exceeds safe current (example: 2.5A)
+          if (id(current_5v_ch1).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 1 overcurrent detected!");
+            // Optionally turn off the relay
+            // id(relay_5v_ch1).turn_off();
+          }
+          if (id(current_5v_ch2).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 2 overcurrent detected!");
+          }
+          if (id(current_5v_ch3).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 3 overcurrent detected!");
+          }
+          if (id(current_5v_ch4).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 4 overcurrent detected!");
+          }
+          if (id(current_5v_ch5).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 5 overcurrent detected!");
+          }
+          if (id(current_5v_ch6).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 6 overcurrent detected!");
+          }
+          if (id(current_5v_ch7).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 7 overcurrent detected!");
+          }
+          if (id(current_5v_ch8).state > 2.5) {
+            ESP_LOGW("overcurrent", "5V Channel 8 overcurrent detected!");
+          }
+          if (id(current_12v_ch1).state > 2.5) {
+            ESP_LOGW("overcurrent", "12V Channel 1 overcurrent detected!");
+          }
+          if (id(current_12v_ch2).state > 2.5) {
+            ESP_LOGW("overcurrent", "12V Channel 2 overcurrent detected!");
+          }
+          if (id(current_12v_ch3).state > 2.5) {
+            ESP_LOGW("overcurrent", "12V Channel 3 overcurrent detected!");
+          }
+          if (id(current_12v_ch4).state > 2.5) {
+            ESP_LOGW("overcurrent", "12V Channel 4 overcurrent detected!");
+          }
