@@ -107,6 +107,7 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "error",
+        "text_on_edge_cuts": "error",
         "text_thickness": "error",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
@@ -459,6 +460,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -729,8 +731,8 @@
       "Root"
     ],
     [
-      "bd689797-2c2b-492c-a531-7a7848b8c4b6",
-      "Current_messurment"
+      "73407753-3e2f-484a-9c92-512869db808f",
+      "5V Channel"
     ]
   ],
   "text_variables": {}
