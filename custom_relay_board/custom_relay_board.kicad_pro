@@ -190,7 +190,8 @@
         0.0,
         0.2,
         0.4,
-        0.6
+        0.6,
+        3.5
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -468,7 +469,9 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "easyeda2kicad"
+    ]
   },
   "meta": {
     "filename": "custom_relay_board.kicad_pro",
@@ -737,6 +740,10 @@
     [
       "a14fc813-667c-450b-a9d5-53b6b123d036",
       "Root"
+    ],
+    [
+      "e181d721-c95d-4e0e-b913-0da73d6e4ee0",
+      "BTT6200 logic"
     ]
   ],
   "text_variables": {}
