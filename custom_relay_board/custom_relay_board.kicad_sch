@@ -9379,7 +9379,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 154.432 144.018 90)
 			(effects
 				(font
@@ -11651,7 +11651,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CD74HC4051"
+		(property "Value" "CD74HC4051M96"
 			(at 36.4333 162.56 0)
 			(effects
 				(font
@@ -12222,7 +12222,7 @@
 				)
 			)
 		)
-		(property "Value" "4D03WGJ0103T5E"
+		(property "Value" "4x10kΩ"
 			(at 105.41 83.82 0)
 			(effects
 				(font
@@ -13944,7 +13944,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 96.012 174.498 90)
 			(effects
 				(font
@@ -14568,7 +14568,7 @@
 				)
 			)
 		)
-		(property "Value" "4D03WGJ0103T5E"
+		(property "Value" "4x10kΩ"
 			(at 105.41 144.018 0)
 			(effects
 				(font
@@ -15370,7 +15370,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 197.612 144.018 90)
 			(effects
 				(font
@@ -15594,7 +15594,7 @@
 				)
 			)
 		)
-		(property "Value" "4D03WGJ0103T5E"
+		(property "Value" "4x10kΩ"
 			(at 105.41 121.92 0)
 			(effects
 				(font
@@ -16124,7 +16124,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 240.792 144.018 90)
 			(effects
 				(font
@@ -16202,7 +16202,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 139.192 174.498 90)
 			(effects
 				(font
