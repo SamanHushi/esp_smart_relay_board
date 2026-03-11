@@ -55,6 +55,27 @@ jobs:
           mkdir -p site/main site/connector
           cp output/custom_relay_board/Assembly/index.html site/main/index.html
           cp output/custom_relay_connector_board/Assembly/index.html site/connector/index.html
+          cat > site/index.html << 'EOF'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>ESP Smart Relay Board - Interactive BoM</title>
+            <style>
+              body { font-family: system-ui, sans-serif; max-width: 600px; margin: 4rem auto; padding: 1rem; }
+              h1 { margin-bottom: 2rem; }
+              a { display: block; padding: 1rem; margin: 0.5rem 0; background: #0366d6; color: white; text-decoration: none; border-radius: 6px; }
+              a:hover { background: #0256b9; }
+            </style>
+          </head>
+          <body>
+            <h1>Interactive BoM</h1>
+            <a href="main/">Custom Relay Board</a>
+            <a href="connector/">Custom Relay Connector Board</a>
+          </body>
+          </html>
+          EOF
 
       - name: Upload artifact (GitHub pages)
         uses: actions/upload-pages-artifact@v4
