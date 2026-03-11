@@ -48,7 +48,7 @@ jobs:
 
       - name: upload results
         if: ${{ always() }}
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v5
         with:
           name: output
           path: output
@@ -60,14 +60,13 @@ jobs:
           cp output/custom_relay_connector_board/Assembly/index.html site/connector/index.html
 
       - name: Upload artifact (GitHub pages)
-        if: ${{ vars.ENABLE_PAGES == 'true' }}
         uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
   # Deployment job
   deploy:
-    if: github.ref == 'refs/heads/main' && vars.ENABLE_PAGES == 'true'
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
