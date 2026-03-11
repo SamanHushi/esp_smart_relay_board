@@ -338,6 +338,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "560"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e4c9c06-9eff-4e5c-9e79-9ec5c7e8cbd2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/6a02b525-6e61-4bdf-844c-74a9da5f8dbf")
 		(sheetname "/BTT6200 logic/")
@@ -545,6 +558,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e0e524df-76eb-46cc-a8fc-9b3db0aa17a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7682d7b1-8881-4688-a8b4-f46cf2312d8f")
 			(effects
 				(font
 					(size 1 1)
@@ -765,6 +791,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "570"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0031187-c650-41c7-bd40-2c2b8cce452d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/8a97f3e3-5126-4521-b6f9-648cfee66c0f")
 		(sheetname "/")
@@ -974,6 +1013,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "559"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f93aedda-869f-42ee-8fce-be059b88e3a1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1189,6 +1241,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "568"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3d7bc5c-8648-4df9-a17a-f04aa5b71bab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/54660aa8-35d5-4c78-ada9-aec68c791940")
 		(sheetname "/BTT6200 logic/")
@@ -1386,6 +1451,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "571"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d094dbf-923b-4b80-8237-2a6f1e947073")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1597,6 +1675,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e8e3647-164a-4e9e-b9bc-3643b167a0a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b183900a-5d80-4733-8d39-f1725420bed8")
 			(effects
 				(font
 					(size 1 1)
@@ -1817,6 +1908,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "559"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cbbcdb4-8072-4750-9467-c66f891c6bbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/089bd7c2-db04-44c4-851d-528c1c1ffeaa")
 		(sheetname "/")
@@ -2030,6 +2134,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "567"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d45e5cc2-a6e1-4b65-89e1-bc1541fdb1a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/2e80d20e-fd99-4b27-aa3c-f21d66ef2b6c")
 		(sheetname "/")
@@ -2192,7 +2309,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_2"
+		(property "Value" "BTT62004E"
 			(at 0 6.85 90)
 			(layer "F.Fab")
 			(uuid "6c30355c-3ef9-46eb-93c6-85601a6c7296")
@@ -2233,6 +2350,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7712ed05-486e-42a8-8cf7-2595c299d22f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "588"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fb792a3-3697-40d5-b1e9-430607a7f5ec")
 			(effects
 				(font
 					(size 1 1)
@@ -3592,6 +3722,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "561"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71626aaa-4a02-480d-a2f4-19533ddaf6e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59869c76-2542-4816-823e-251a6378f7ec")
 		(sheetname "/")
 		(sheetfile "custom_relay_board.kicad_sch")
@@ -3819,6 +3962,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "29489bb6-5727-4193-b948-bd63290458f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e904050f-8437-490a-b448-410f3f2eb17c")
 			(effects
 				(font
 					(size 1 1)
@@ -4057,6 +4213,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "554"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55bff59e-e6ff-410f-838b-7a842a7c59f7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4396,7 +4565,7 @@
 				)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BTT62004E"
 			(at 0 6.85 90)
 			(layer "F.Fab")
 			(uuid "565c79a7-521a-4c08-9a29-9844a0478f29")
@@ -4437,6 +4606,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "235231f3-f9a9-46a7-91fa-75eac2ead7ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "588"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9c24d13-204e-4937-8907-a0735cec0134")
 			(effects
 				(font
 					(size 1 1)
@@ -5799,6 +5981,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "570"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30184f48-36e0-43d6-a4f2-54a80215b753")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/612e5685-2d2a-49aa-98d0-6983c42fba6b")
 		(sheetname "/")
@@ -6006,6 +6201,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "558"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6665e7ed-07e6-4734-ae5c-b625e902506b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6577,6 +6785,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "571"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "712da998-c7ad-40e5-aaf4-b3384cb34c3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*")
 		(path "/9ea7a03b-e45b-459e-a865-c82df508abd8")
 		(sheetname "/")
@@ -6780,6 +7001,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "accf3441-ee3d-4320-8cc6-edcf4762e19b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "556"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27a84759-a7ef-43e2-abf3-0397fc27e00f")
 			(effects
 				(font
 					(size 1 1)
@@ -7024,6 +7258,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "568"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50eaad4f-01c4-4263-ae20-32c9448382a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/d93de73f-6b1c-43be-a526-68e7c7c75ae5")
 		(sheetname "/BTT6200 logic/")
@@ -7237,6 +7484,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "567"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5abedd6-4c09-4fb2-a5db-99da9b3047fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9e3e4588-acf8-4e58-9906-2a5b09183e7b")
 		(sheetname "/")
@@ -7444,6 +7704,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dbd86b51-8fb9-448a-8758-8ef17d672ccf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "19"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbc992fd-9687-41fd-acb0-dfa8f0c8d44e")
 			(effects
 				(font
 					(size 1 1)
@@ -7797,6 +8070,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1befa30a-0497-4ae9-a333-c795ef72abc8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "247"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea2ce7e1-bd7b-4182-b9fd-e022d0868d44")
 			(effects
 				(font
 					(size 1 1)
@@ -8298,6 +8584,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "555"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f4eaa7f-5a37-4053-857a-865e92bfecd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/29a40a84-987a-4e39-af41-cf4002e346f5")
 		(sheetname "/BTT6200 logic/")
@@ -8634,6 +8933,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "431"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e488b4a4-0a67-4444-97a7-8fb0d4f5ad60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/3f3961c8-a990-4803-bb3d-5c8f511fe1e5")
 		(sheetname "/")
 		(sheetfile "custom_relay_board.kicad_sch")
@@ -8835,6 +9147,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "559"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c23e95ab-272f-4194-9d95-f73506daf6ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cc69682f-eb91-4a4d-949c-7368ed974037")
 		(sheetname "/")
@@ -9032,6 +9357,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "571"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a06cfedd-e5b1-4e02-886c-a0b73a36379c")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9246,6 +9584,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "431"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09e69c77-b84a-440b-b868-ec3601e4aa9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5e8326bc-9931-4e58-a698-a0eee6ecb79f")
 		(sheetname "/")
 		(sheetfile "custom_relay_board.kicad_sch")
@@ -9424,6 +9775,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "571"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fc56c06-84fc-4aac-9a9d-e6dee1bff104")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*")
 		(path "/4161f71a-5bcc-4d0a-a9c1-e82dcd96fb1e")
 		(sheetname "/")
@@ -9586,7 +9950,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_1"
+		(property "Value" "BTT62004E"
 			(at 0 6.85 90)
 			(layer "F.Fab")
 			(uuid "f583ad03-46f8-4593-a35e-1ea66038fecc")
@@ -9627,6 +9991,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "22fa880e-7bfc-432f-bad1-fdb584dd5b69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "588"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f1779f5-24e6-481b-bb87-ddea459dff6a")
 			(effects
 				(font
 					(size 1 1)
@@ -10990,6 +11367,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "19"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fc5edc6-b63d-41e2-bb8d-e5a92e1afe48")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/e54d1d4b-29c5-48eb-811f-7d2134af3284")
 		(sheetname "/")
@@ -11203,6 +11593,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "560"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d225518-c36d-47c5-9c6f-c353ea238c76")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/4503a8d5-2965-41ad-84bc-a3fcc3a198ae")
 		(sheetname "/BTT6200 logic/")
@@ -11410,6 +11813,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "128a3ed9-5075-40b4-8524-7750e82a2336")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25f76bd8-602d-4e24-b633-d84e3d4b41c3")
 			(effects
 				(font
 					(size 1 1)
@@ -11631,6 +12047,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "066c5095-f36e-48e8-87b0-b501bcf68016")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/950d17c9-49eb-4003-a76e-3cda252968e1")
 		(sheetname "/")
@@ -11834,6 +12263,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aa297f5f-63fe-480f-8fb0-837a5933ecbd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c1afefc-9e49-4a39-9255-f3aa5f77a9e2")
 			(effects
 				(font
 					(size 1 1)
@@ -12068,6 +12510,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d4390e78-dead-430a-8bd3-055f5ad55108")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "556"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93bf4840-c0a4-40cf-b47c-c1200b0e2aec")
 			(effects
 				(font
 					(size 1 1)
@@ -12312,6 +12767,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "559"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "907cd9d4-ed0b-4f50-a044-33a6c41e78dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/17cf7078-f89a-48ca-837c-c875570356e8")
 		(sheetname "/")
@@ -12521,6 +12989,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "570"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1edf3f3c-ca40-4aed-b3a9-02127711a2a5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12738,6 +13219,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "570"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1205a17-13bd-4388-a590-1df3b7c3ee2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d3cbce4a-eaed-4a96-b386-4ff174b3ef09")
 		(sheetname "/")
@@ -12943,6 +13437,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b84bb2de-1604-4958-9c2f-e26c74551fe2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "572"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dd94ce4-fc9f-458f-b5bb-f3b2e4690cb2")
 			(effects
 				(font
 					(size 1 1)
@@ -13164,6 +13671,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d1c63e8-5fbc-40f5-9ac0-ad0dec4105b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f2df5d1a-8b57-4f37-bba3-29babb634e3c")
 		(sheetname "/")
@@ -13369,6 +13889,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "75f55e59-3eb0-4404-b154-6c7e9580de11")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bd33a7b-52cc-4828-adc3-a4818018e237")
 			(effects
 				(font
 					(size 1 1)
@@ -13589,6 +14122,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "559"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f98d88a5-3d5d-44b8-a761-e847c4f8b7ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/39e501b8-9897-473a-8aa8-cbec10b40147")
 		(sheetname "/")
@@ -13799,6 +14345,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "557"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "966bce41-8e61-44ba-aae5-38ec7236cff1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/a3023991-2a6a-4da8-b51c-815fb66b37e5")
 		(sheetname "/BTT6200 logic/")
 		(sheetfile "untitled.kicad_sch")
@@ -13997,6 +14556,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "940a04f0-97c2-4894-a5ef-e7e57041c012")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "557"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52e58a09-46f2-4c66-b8e8-70a402cc4b8b")
 			(effects
 				(font
 					(size 1 1)
@@ -14210,6 +14782,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "568"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f6ed6f8-cbf2-474a-89c7-669fcd5e67c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/fc05e4de-5f33-45be-8f2e-5f0a3bea6a64")
 		(sheetname "/BTT6200 logic/")
@@ -14413,6 +14998,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cd67f84f-e709-4315-9110-02ed7893dced")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e0aa38e-16de-4ce3-b555-ae8385e7599b")
 			(effects
 				(font
 					(size 1 1)
@@ -14656,6 +15254,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "572"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e58e902-1b1f-4507-8f94-ec0a8c52267a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/62c55449-825f-4688-9ca7-84ae8b216ae5")
 		(sheetname "/BTT6200 logic/")
@@ -14863,6 +15474,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0d00b1ea-4a96-497a-ab49-03dc1c7b9488")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6c764f5-d595-4fdb-a226-e28ebd3de44b")
 			(effects
 				(font
 					(size 1 1)
@@ -15084,6 +15708,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5141d35f-6eba-4d70-bd86-8780061ad7d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/ce0c1cd3-cd5e-44dd-a098-77655d0ee47c")
 		(sheetname "/")
@@ -15287,6 +15924,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44f3a8d8-69a6-4c3a-bb94-68810ba0e313")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "556"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "681b977c-72a0-4795-b98f-10d774c671c4")
 			(effects
 				(font
 					(size 1 1)
@@ -15521,6 +16171,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dc876e45-62b4-4af9-8319-e8e6e3cfb094")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89c25713-2b63-41eb-a913-6dfc101fe203")
 			(effects
 				(font
 					(size 1 1)
@@ -15766,6 +16429,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "296e0e5d-b3c1-4c17-8820-2eca6442446a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/9f7a8f81-2f42-4bf1-bb08-8a8270b056b9")
 		(sheetname "/BTT6200 logic/")
@@ -15973,6 +16649,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62575c7e-ac9f-4259-a371-7b012cbfddc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "19"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44a11214-11ad-4121-b48d-5a571bb24c7b")
 			(effects
 				(font
 					(size 1 1)
@@ -16193,6 +16882,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "567"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4d25096-cc7d-4385-a8fa-b177d344e047")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/47a99323-eebf-4072-a67c-65b5ec75c201")
 		(sheetname "/")
@@ -16398,6 +17100,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f2303df-624c-405a-bf2b-264625031775")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "572"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72df6bf5-9338-476b-8cc7-2c58101cda46")
 			(effects
 				(font
 					(size 1 1)
@@ -16616,6 +17331,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "560"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04750047-e129-4fc1-9368-aaa847937fcd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/024a5bda-6c6e-4015-ab60-5304fc945b3f")
 		(sheetname "/BTT6200 logic/")
@@ -16823,6 +17551,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "555"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7932d283-3de8-4c74-a4ed-61cce8cb5235")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17164,6 +17905,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "555"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76eb75e5-1c6e-483f-822e-3ba02dfa3644")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/b36bebfa-0571-4d4f-9a0e-3f195a06a293")
 		(sheetname "/BTT6200 logic/")
@@ -17500,6 +18254,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "561"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "127dddf8-53da-4c1c-955c-c012f09df106")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/dd5b7fd7-7d12-4865-90af-dd316a0929b8")
 		(sheetname "/")
 		(sheetfile "custom_relay_board.kicad_sch")
@@ -17738,6 +18505,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "19"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47e4c95f-dc1b-4371-ad04-00a9b76450b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/119ac8f2-dccf-407d-90de-5c9c8101b140")
 		(sheetname "/")
@@ -17948,6 +18728,19 @@
 				)
 			)
 		)
+		(property "partdb_id" "557"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11100a05-9c70-4f47-a74c-86277014cfc4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e181d721-c95d-4e0e-b913-0da73d6e4ee0/42b287ca-4f82-4386-823a-bd4483632af7")
 		(sheetname "/BTT6200 logic/")
 		(sheetfile "untitled.kicad_sch")
@@ -18140,6 +18933,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "571"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c30e4f1a-b846-4421-92eb-a2a25b0a1975")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18351,6 +19157,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dc6e1f05-c839-4d97-bdd6-395db608bb37")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "partdb_id" "19"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70732949-6a16-4761-a55c-ab1fa25db587")
 			(effects
 				(font
 					(size 1 1)
@@ -23580,6 +24399,20 @@
 				(justify mirror)
 			)
 		)
+		(property "partdb_id" "576"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "537b72ee-a3f6-4067-b31f-535a75f973c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/8de9cb6b-d00b-4681-9162-8ae2f040ff5d")
 		(sheetname "/")
@@ -24070,6 +24903,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "bc05c4aa-dc2b-4796-bbce-60e4ff183983")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "partdb_id" "580"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3b6cd8d-8223-4cf2-ba14-edc5d062b916")
 			(effects
 				(font
 					(size 1 1)
@@ -24759,6 +25606,20 @@
 				(justify mirror)
 			)
 		)
+		(property "partdb_id" "579"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "723a9f7a-7f79-4851-bfa4-6e6157ca1c09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "*WR-DC*694106301002*")
 		(path "/33210a97-f3ee-4aec-843d-22f87d5f31e8")
 		(sheetname "/")
@@ -25129,6 +25990,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a184b2ad-7208-4265-8b48-11b7a3df2e99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "partdb_id" "580"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "01c289ce-cc58-4287-b14c-0eebad488fa8")
 			(effects
 				(font
 					(size 1 1)
@@ -25624,6 +26499,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5369c9ec-4db4-4457-9956-1f16330e20e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "partdb_id" "580"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7dc572ed-b474-4bd0-abfe-9a923f9e3557")
 			(effects
 				(font
 					(size 1 1)
