@@ -25,7 +25,7 @@ outputs:
     options:
       # https://kibot.readthedocs.io/en/master/configuration/outputs/IBoMOptions.html
       output: "index.%x"
-      extra_data_file: "%F.kicad_sch"
+      extra_data_file: "%F.kicad_pcb"
       extra_fields: Description,LCSC,partdb_id
       dark_mode: true
       highlight_pin1: selected
