@@ -35,6 +35,17 @@ fp-info-cache
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
+**/*-_old
 
 # Local project settings
 *.kicad_prl
+
+# Kibot
+.cache/
+generated/
+
+# JLCPCB
+custom_relay_connector_board/jlcpcb/
+custom_relay_board/jlcpcb/
+
+production/

@@ -4894,9 +4894,9 @@
 		(at 91.44 27.94 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "00a297f8-40fd-4663-9fbd-da0e2dee15a9")
 		(property "Reference" "C18"
 			(at 91.44 21.844 90)
@@ -4950,6 +4950,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 91.44 27.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b9c9a6cf-276f-4354-a107-6bd7ab0fa566")
 		)
@@ -4970,9 +4979,9 @@
 		(at 45.72 48.26 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "024a5bda-6c6e-4015-ab60-5304fc945b3f")
 		(property "Reference" "R2"
 			(at 45.974 50.292 90)
@@ -5017,6 +5026,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 45.72 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "df1dacd8-ba78-4a6f-a8d1-b2b9499c2513")
 		)
@@ -5037,9 +5055,9 @@
 		(at 83.82 53.34 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "0306d54e-434c-497d-a84c-a04929f09762")
 		(property "Reference" "U5"
@@ -5087,6 +5105,15 @@
 		)
 		(property "LCSC Part" "C534876"
 			(at 83.82 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 83.82 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5380,9 +5407,9 @@
 		(at 254 87.63 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "11d0ff65-afa3-4c7e-8588-0721e620db1c")
 		(property "Reference" "RN7"
@@ -5430,6 +5457,15 @@
 		)
 		(property "LCSC Part" "C29718"
 			(at 254 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 254 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5541,9 +5577,9 @@
 		(at 52.07 74.93 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "1f2b65e6-9cd3-43e7-a21c-a9a8d8059000")
 		(property "Reference" "RN9"
@@ -5593,6 +5629,15 @@
 		)
 		(property "LCSC Part" "C29718"
 			(at 68.58 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 52.07 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5703,9 +5748,9 @@
 		(at 254 30.48 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "1fd86fdb-162a-4979-b591-922dcfbe3594")
 		(property "Reference" "C19"
 			(at 254 16.002 90)
@@ -5761,6 +5806,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 254 30.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ee066460-2548-4ad4-adc9-d0d7d29f90fb")
 		)
@@ -5800,9 +5854,9 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "29a40a84-987a-4e39-af41-cf4002e346f5")
 		(property "Reference" "D1"
@@ -5843,6 +5897,15 @@
 		)
 		(property "Description" "250V, 0.4A, High-speed Switching Diode, SOT-23"
 			(at 35.56 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 35.56 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5938,9 +6001,9 @@
 		(at 116.84 175.26 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "3dd955ec-e637-468a-b3ba-2b3dbfdd5d33")
 		(property "Reference" "RN10"
@@ -5995,6 +6058,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 116.84 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e39d72b0-513b-4dac-ae5e-1a8d5b2d02ef")
 		)
@@ -6033,9 +6105,9 @@
 		(at 116.84 118.11 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "42b287ca-4f82-4386-823a-bd4483632af7")
 		(property "Reference" "C4"
 			(at 116.84 103.632 90)
@@ -6091,6 +6163,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 116.84 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "39606677-17fc-4372-8fea-6ea4c6ff8fe9")
 		)
@@ -6129,9 +6210,9 @@
 		(at 181.61 52.07 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "4503a8d5-2965-41ad-84bc-a3fcc3a198ae")
 		(property "Reference" "R25"
 			(at 181.864 54.102 90)
@@ -6176,6 +6257,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 181.61 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "fb7517a8-a075-4f57-a908-88476ab35b83")
 		)
@@ -6196,9 +6286,9 @@
 		(at 83.82 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "50ac1b24-f737-41e0-8939-27cf04d6e9d7")
 		(property "Reference" "U8"
@@ -6246,6 +6336,15 @@
 		)
 		(property "LCSC Part" "C534876"
 			(at 83.82 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 83.82 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6343,9 +6442,9 @@
 		(at 41.91 58.42 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "54660aa8-35d5-4c78-ada9-aec68c791940")
 		(property "Reference" "R1"
 			(at 42.164 60.452 90)
@@ -6390,6 +6489,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 41.91 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e10d0681-7317-4c75-8be8-ee0ca5327848")
 		)
@@ -6410,9 +6518,9 @@
 		(at 175.26 90.17 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "62c55449-825f-4688-9ca7-84ae8b216ae5")
 		(property "Reference" "C15"
 			(at 175.26 84.074 90)
@@ -6466,6 +6574,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 175.26 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "39b89081-ebe6-4985-8dfb-adfbadf694b1")
 		)
@@ -6486,9 +6603,9 @@
 		(at 45.72 139.7 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "6a02b525-6e61-4bdf-844c-74a9da5f8dbf")
 		(property "Reference" "R4"
 			(at 45.974 141.732 90)
@@ -6533,6 +6650,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 45.72 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1f5f9f1f-33f7-49f3-9abf-e8f14152bbda")
 		)
@@ -6553,9 +6679,9 @@
 		(at 52.07 166.37 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "82dde62d-0714-4824-ae8a-a8f5cde6011b")
 		(property "Reference" "RN11"
@@ -6612,6 +6738,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 52.07 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a4221ffa-b8c1-4c88-91e9-ca3c984d64c3")
 		)
@@ -6650,9 +6785,9 @@
 		(at 219.71 57.15 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "86dcb5e9-70fb-446c-bb24-4a2ca2f12e3c")
 		(property "Reference" "U7"
@@ -6700,6 +6835,15 @@
 		)
 		(property "LCSC Part" "C534876"
 			(at 219.71 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 219.71 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6928,9 +7072,9 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "9f7a8f81-2f42-4bf1-bb08-8a8270b056b9")
 		(property "Reference" "C17"
 			(at 229.87 25.654 90)
@@ -6977,6 +7121,15 @@
 		)
 		(property "LCSC" "C1591"
 			(at 231.1401 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 229.87 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7070,9 +7223,9 @@
 		(at 116.84 26.67 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "a3023991-2a6a-4da8-b51c-815fb66b37e5")
 		(property "Reference" "C2"
 			(at 116.84 12.192 90)
@@ -7121,6 +7274,15 @@
 		)
 		(property "LCSC Part" "C700524"
 			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 116.84 26.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7231,9 +7393,9 @@
 		(at 116.84 83.82 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b2d937aa-ea8d-4de1-8d2f-8619fa8192df")
 		(property "Reference" "RN8"
@@ -7288,6 +7450,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1a0bb0e4-ccd4-421e-94a9-d800539e9678")
 		)
@@ -7327,9 +7498,9 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b36bebfa-0571-4d4f-9a0e-3f195a06a293")
 		(property "Reference" "D3"
@@ -7370,6 +7541,15 @@
 		)
 		(property "Description" "250V, 0.4A, High-speed Switching Diode, SOT-23"
 			(at 35.56 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 35.56 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7465,9 +7645,9 @@
 		(at 91.44 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "cfbe6b05-7435-4580-8a2a-9f88aa3e1a74")
 		(property "Reference" "C5"
 			(at 91.44 115.824 90)
@@ -7514,6 +7694,15 @@
 		)
 		(property "LCSC" "C1591"
 			(at 90.1699 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 91.44 121.92 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7606,9 +7795,9 @@
 		(at 39.37 86.36 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "d715b28a-51bf-4d53-93ee-b0cdd5fe6698")
 		(property "Reference" "C3"
 			(at 39.37 80.264 90)
@@ -7662,6 +7851,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 39.37 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bc5a7119-31e4-4e47-8c78-a4a60d8671ff")
 		)
@@ -7683,9 +7881,9 @@
 		(at 177.8 62.23 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "d93de73f-6b1c-43be-a526-68e7c7c75ae5")
 		(property "Reference" "R39"
 			(at 178.054 64.262 90)
@@ -7730,6 +7928,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 177.8 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c35fa905-9f64-4f23-ba4b-caeb57d22104")
 		)
@@ -7751,9 +7958,9 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "dde95e6b-e738-4cf0-8dd2-32a0a7330668")
 		(property "Reference" "D2"
@@ -7794,6 +8001,15 @@
 		)
 		(property "Description" "250V, 0.4A, High-speed Switching Diode, SOT-23"
 			(at 171.45 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 171.45 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7890,9 +8106,9 @@
 		(at 187.96 78.74 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e637c143-4d87-40af-918b-14113027313b")
 		(property "Reference" "RN6"
@@ -7949,6 +8165,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 187.96 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "862ff6c9-0d83-47db-8621-92fd0daf7d22")
 		)
@@ -7987,9 +8212,9 @@
 		(at 39.37 177.8 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "e8d99c57-98a5-49b8-89fa-3c7bf27458ab")
 		(property "Reference" "C6"
 			(at 39.37 171.704 90)
@@ -8043,6 +8268,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 39.37 177.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f3982e16-e4d2-481e-bae1-c57c31d282d5")
 		)
@@ -8064,9 +8298,9 @@
 		(at 41.91 151.13 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "fc05e4de-5f33-45be-8f2e-5f0a3bea6a64")
 		(property "Reference" "R3"
 			(at 42.164 153.162 90)
@@ -8104,6 +8338,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 41.91 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)

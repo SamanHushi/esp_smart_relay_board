@@ -539,7 +539,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C458914"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4014,7 +4014,7 @@
 				)
 			)
 		)
-		(property "Value" "CD74HC4051"
+		(property "Value" "CD74HC4051M96"
 			(at 0 5.9 0)
 			(layer "F.Fab")
 			(uuid "e0a9cfd8-481a-41ee-bc9e-0e098925d99e")
@@ -6774,7 +6774,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C779384"
+		(property "LCSC Part" "C29718"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7438,7 +7438,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C458914"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10977,7 +10977,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C458914"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11618,7 +11618,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C458914"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12062,7 +12062,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C779384"
+		(property "LCSC Part" "C29718"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12937,7 +12937,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" "C1591"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13151,7 +13151,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C458914"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14643,7 +14643,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" "C1591"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14857,7 +14857,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C458914"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15071,7 +15071,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C458914"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15281,7 +15281,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C779384"
+		(property "LCSC Part" "C29718"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15967,7 +15967,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C458914"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16392,7 +16392,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" "C1591"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17725,7 +17725,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C458914"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18345,7 +18345,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C458914"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

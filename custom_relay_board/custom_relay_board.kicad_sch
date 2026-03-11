@@ -9424,6 +9424,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 154.94 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c54cf2f6-b12c-4172-abfe-709a221e286b")
 		)
@@ -9551,6 +9560,15 @@
 		)
 		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
 			(at 134.62 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "571"
+			(at 134.62 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9690,6 +9708,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "559"
+			(at 96.52 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0c20583f-556e-49b1-aa9d-3499b7f7e8a8")
 		)
@@ -9710,9 +9737,9 @@
 		(at 130.81 62.23 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "0c728abd-00cc-46ac-abe6-c0be86dd9c32")
 		(property "Reference" "J14"
 			(at 135.89 60.9599 90)
@@ -9752,6 +9779,15 @@
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 130.81 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9921,6 +9957,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "580"
+			(at 215.9 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "7"
 			(uuid "a6ffefe5-ffd4-47b6-859f-3316e5b807d0")
 		)
@@ -10017,6 +10062,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "19"
+			(at 86.36 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "145770dd-b27f-4ef1-bb50-565d6c95c682")
 		)
@@ -10037,9 +10091,9 @@
 		(at 267.97 38.1 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "129b586f-658d-4182-8617-519fd21522af")
 		(property "Reference" "J4"
 			(at 276.86 36.8299 90)
@@ -10079,6 +10133,15 @@
 		)
 		(property "Description" "USB Type A connector"
 			(at 267.97 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 267.97 38.1 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10220,6 +10283,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 198.12 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "559"
+			(at 198.12 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10419,6 +10491,15 @@
 		)
 		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
 			(at 220.98 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "571"
+			(at 220.98 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10693,6 +10774,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "567"
+			(at 38.1 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "7e201042-089e-45ec-802f-645cea2c04b7")
 		)
@@ -10779,9 +10869,9 @@
 		(at 236.22 43.18 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "31413269-df1a-4db8-bb83-e02fb66d51ec")
 		(property "Reference" "J18"
@@ -10911,6 +11001,15 @@
 		)
 		(property "IR (A)" "2"
 			(at 248.92 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 236.22 43.18 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11127,6 +11226,15 @@
 				(justify left)
 			)
 		)
+		(property "partdb_id" "579"
+			(at 125.73 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "c8c064ab-6927-426c-91b1-a17e6d361803")
 		)
@@ -11190,6 +11298,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 139.7 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "559"
+			(at 139.7 185.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11342,6 +11459,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "431"
+			(at 41.91 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "843691ca-acdc-4537-a772-cf4d65c4cb55")
 		)
@@ -11416,6 +11542,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "571"
+			(at 76.2 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e7ea8fcf-1510-41a1-baf8-7d21b0d3f15a")
 		)
@@ -11477,6 +11612,15 @@
 		)
 		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
 			(at 177.8 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "571"
+			(at 177.8 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11617,6 +11761,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "567"
+			(at 48.26 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "4fe0c0d5-c9d8-4e4a-8bcc-d5de80613de2")
 		)
@@ -11679,6 +11832,15 @@
 			)
 		)
 		(property "Description" "8-channel analog multiplexer/demultiplexer, DIP-16/SOIC-16/TSSOP-16"
+			(at 34.29 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "554"
 			(at 34.29 175.26 0)
 			(effects
 				(font
@@ -11815,9 +11977,9 @@
 		(at 267.97 76.2 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4dd65a87-62ea-4789-af60-eec42526dd8e")
 		(property "Reference" "J2"
@@ -11858,6 +12020,15 @@
 		)
 		(property "Description" "USB Type A connector"
 			(at 267.97 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 267.97 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11961,9 +12132,9 @@
 		(at 245.11 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "53826f06-5dc6-47d0-ad83-e235c6183c95")
 		(property "Reference" "J19"
@@ -12100,6 +12271,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 245.11 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "c1d6e0b0-8f24-4470-b4b7-6304fc5eab99")
 		)
@@ -12138,9 +12318,9 @@
 		(at 180.34 62.23 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "564dcfd6-569d-45ca-976c-27df4182e739")
 		(property "Reference" "J12"
 			(at 185.42 60.9599 90)
@@ -12180,6 +12360,15 @@
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 180.34 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 180.34 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12259,6 +12448,15 @@
 		)
 		(property "LCSC Part" "C29718"
 			(at 105.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 105.41 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12356,6 +12554,15 @@
 		)
 		(property "LCSC Part" "C2765527"
 			(at 106.68 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "431"
+			(at 95.25 36.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12502,6 +12709,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "570"
+			(at 43.18 146.05 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "354012b7-e92a-487c-add5-92871cd9f8e3")
 		)
@@ -12562,6 +12778,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 241.3 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "559"
+			(at 241.3 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12633,6 +12858,15 @@
 			)
 		)
 		(property "Description" "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA/B7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017),  SOIC-28"
+			(at 68.58 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "558"
 			(at 68.58 119.38 0)
 			(effects
 				(font
@@ -12806,9 +13040,9 @@
 		(at 267.97 57.15 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6e034293-2e4d-4ae8-ae2d-bf5f20af66a0")
 		(property "Reference" "J3"
@@ -12856,6 +13090,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 267.97 57.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1c99e5a6-ba0d-4ec7-83dc-cfc00149e105")
 		)
@@ -12885,9 +13128,9 @@
 		(at 175.26 48.26 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "73e1cc45-08d0-429f-b0bd-8cc89d354c77")
 		(property "Reference" "J20"
@@ -13018,6 +13261,15 @@
 		)
 		(property "IR (A)" "2"
 			(at 134.62 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 175.26 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13298,6 +13550,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "247"
+			(at 57.15 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "21"
 			(uuid "cd16eec9-fa92-468f-a61a-4f97155e45db")
 		)
@@ -13550,6 +13811,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "19"
+			(at 190.5 161.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "fb18b37f-eb64-4d34-99cd-7df7687b7259")
 		)
@@ -13621,6 +13891,15 @@
 		)
 		(property "LCSC" "C458914"
 			(at 229.8699 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "19"
+			(at 231.14 161.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13706,6 +13985,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "19"
+			(at 144.78 161.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "77e03f63-5b63-4e55-81a2-3d6811e6e916")
 		)
@@ -13766,6 +14054,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 45.72 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "570"
+			(at 45.72 121.92 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13835,6 +14132,15 @@
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 158.75 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "576"
+			(at 158.75 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13989,6 +14295,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 96.52 177.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1c7187d3-fae6-40d4-bfe2-e017a18aec56")
 		)
@@ -14115,6 +14430,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 48.26 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "570"
+			(at 48.26 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14255,6 +14579,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "567"
+			(at 43.18 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "65a94c46-bba7-483e-90a0-e341c4d7b4fe")
 		)
@@ -14323,6 +14656,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "571"
+			(at 119.38 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "213015a6-63d5-4a1f-bb41-d689a8deaaa7")
 		)
@@ -14343,9 +14685,9 @@
 		(at 267.97 133.35 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "a27380ea-3ea8-43cf-91cc-c7c9952cee7d")
 		(property "Reference" "J8"
@@ -14387,6 +14729,15 @@
 		)
 		(property "Description" "USB Type A connector"
 			(at 267.97 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 267.97 133.35 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14612,6 +14963,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "561"
+			(at 105.41 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2c7dac59-7367-40e4-bc2e-d906f052499b")
 		)
@@ -14699,6 +15059,15 @@
 		)
 		(property "LCSC" "C1591"
 			(at 80.0099 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 81.28 35.56 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14858,9 +15227,9 @@
 		(at 267.97 152.4 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c664e588-f9ba-4608-b37f-3b11bbc2c9a3")
 		(property "Reference" "J9"
@@ -14901,6 +15270,15 @@
 		)
 		(property "Description" "USB Type A connector"
 			(at 267.97 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 267.97 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15068,6 +15446,15 @@
 		)
 		(property "IR (A)" "2"
 			(at 228.6 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "580"
+			(at 215.9 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15252,6 +15639,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "580"
+			(at 215.9 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "7"
 			(uuid "e28073ab-a305-4b97-924f-c73ad9c06194")
 		)
@@ -15337,6 +15733,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "559"
+			(at 154.94 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "df711102-d003-49b1-9b02-defc0a73f15c")
 		)
@@ -15415,6 +15820,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 198.12 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b05200cd-6bd2-447d-acf4-d830328790d3")
 		)
@@ -15435,9 +15849,9 @@
 		(at 267.97 19.05 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "cf302dab-622f-4676-ba19-d160e1019fca")
 		(property "Reference" "J5"
@@ -15478,6 +15892,15 @@
 		)
 		(property "Description" "USB Type A connector"
 			(at 267.97 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 267.97 19.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15561,6 +15984,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "570"
+			(at 38.1 146.05 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "fc1c1561-f441-46f3-98ee-bea71d5730c5")
 		)
@@ -15631,6 +16063,15 @@
 		)
 		(property "LCSC Part" "C29718"
 			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 105.41 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15867,6 +16308,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "19"
+			(at 129.54 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "f8c91036-0498-4254-8b57-65bb28fe89d4")
 		)
@@ -15887,9 +16337,9 @@
 		(at 267.97 114.3 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7910980-c156-41e9-aa69-9bf9a10f9833")
 		(property "Reference" "J7"
@@ -15937,6 +16387,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 267.97 114.3 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ed6a42b5-c0b1-4ca8-9c73-fee9d3b66381")
 		)
@@ -15966,9 +16425,9 @@
 		(at 267.97 95.25 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e868e6b3-e67e-4146-aba8-72bb87c0da7a")
 		(property "Reference" "J6"
@@ -16009,6 +16468,15 @@
 		)
 		(property "Description" "USB Type A connector"
 			(at 267.97 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 267.97 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16169,6 +16637,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 241.3 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "7c9bf263-e2fd-437a-af04-dbaf1768428e")
 		)
@@ -16240,6 +16717,15 @@
 		)
 		(property "LCSC" "C458914"
 			(at 138.4299 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "573"
+			(at 139.7 177.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16333,9 +16819,9 @@
 		(at 154.94 62.23 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "f8ca1fb2-39e9-47f3-a055-fff83f2127b6")
 		(property "Reference" "J13"
 			(at 160.02 60.9599 90)
@@ -16382,6 +16868,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" ""
+			(at 154.94 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c4242eb1-cb80-4d7d-b76d-3c5d42203606")
 		)
@@ -16405,9 +16900,9 @@
 		(at 201.93 62.23 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
+		(in_bom no)
+		(on_board no)
+		(dnp yes)
 		(uuid "fdce12e6-3335-4fbe-a0f9-f44087383d35")
 		(property "Reference" "J11"
 			(at 207.01 60.9599 90)
@@ -16447,6 +16942,15 @@
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 201.93 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" ""
+			(at 201.93 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -4950,6 +4950,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 91.44 27.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b9c9a6cf-276f-4354-a107-6bd7ab0fa566")
 		)
@@ -5017,6 +5026,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "560"
+			(at 45.72 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "df1dacd8-ba78-4a6f-a8d1-b2b9499c2513")
 		)
@@ -5050,7 +5068,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_1"
+		(property "Value" "BTT62004E"
 			(at 83.82 33.02 0)
 			(effects
 				(font
@@ -5087,6 +5105,15 @@
 		)
 		(property "LCSC Part" "C534876"
 			(at 83.82 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "588"
+			(at 83.82 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5437,6 +5464,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "556"
+			(at 254 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a4f01623-99d9-42d3-b156-2d1f4b9509f9")
 		)
@@ -5593,6 +5629,15 @@
 		)
 		(property "LCSC Part" "C29718"
 			(at 68.58 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "561"
+			(at 52.07 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5761,6 +5806,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "557"
+			(at 254 30.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ee066460-2548-4ad4-adc9-d0d7d29f90fb")
 		)
@@ -5843,6 +5897,15 @@
 		)
 		(property "Description" "250V, 0.4A, High-speed Switching Diode, SOT-23"
 			(at 35.56 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "555"
+			(at 35.56 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5995,6 +6058,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "556"
+			(at 116.84 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e39d72b0-513b-4dac-ae5e-1a8d5b2d02ef")
 		)
@@ -6091,6 +6163,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "557"
+			(at 116.84 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "39606677-17fc-4372-8fea-6ea4c6ff8fe9")
 		)
@@ -6176,6 +6257,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "560"
+			(at 181.61 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "fb7517a8-a075-4f57-a908-88476ab35b83")
 		)
@@ -6209,7 +6299,7 @@
 				)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BTT62004E"
 			(at 83.82 124.46 0)
 			(effects
 				(font
@@ -6246,6 +6336,15 @@
 		)
 		(property "LCSC Part" "C534876"
 			(at 83.82 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "588"
+			(at 83.82 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6390,6 +6489,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "568"
+			(at 41.91 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e10d0681-7317-4c75-8be8-ee0ca5327848")
 		)
@@ -6466,6 +6574,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "572"
+			(at 175.26 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "39b89081-ebe6-4985-8dfb-adfbadf694b1")
 		)
@@ -6526,6 +6643,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 45.72 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "560"
+			(at 45.72 139.7 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6612,6 +6738,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "561"
+			(at 52.07 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a4221ffa-b8c1-4c88-91e9-ca3c984d64c3")
 		)
@@ -6663,7 +6798,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_2"
+		(property "Value" "BTT62004E"
 			(at 219.71 36.83 0)
 			(effects
 				(font
@@ -6700,6 +6835,15 @@
 		)
 		(property "LCSC Part" "C534876"
 			(at 219.71 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "588"
+			(at 219.71 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6984,6 +7128,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 229.87 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "337d7946-30d5-40b2-9a8f-9cdaa526f302")
 		)
@@ -7121,6 +7274,15 @@
 		)
 		(property "LCSC Part" "C700524"
 			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "557"
+			(at 116.84 26.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7288,6 +7450,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "556"
+			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1a0bb0e4-ccd4-421e-94a9-d800539e9678")
 		)
@@ -7370,6 +7541,15 @@
 		)
 		(property "Description" "250V, 0.4A, High-speed Switching Diode, SOT-23"
 			(at 35.56 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "555"
+			(at 35.56 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7521,6 +7701,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "573"
+			(at 91.44 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "62566f02-3d76-4fb5-adb7-4d839ed6151a")
 		)
@@ -7662,6 +7851,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "572"
+			(at 39.37 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bc5a7119-31e4-4e47-8c78-a4a60d8671ff")
 		)
@@ -7723,6 +7921,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 177.8 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "568"
+			(at 177.8 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7794,6 +8001,15 @@
 		)
 		(property "Description" "250V, 0.4A, High-speed Switching Diode, SOT-23"
 			(at 171.45 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "555"
+			(at 171.45 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7949,6 +8165,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "561"
+			(at 187.96 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "862ff6c9-0d83-47db-8621-92fd0daf7d22")
 		)
@@ -8043,6 +8268,15 @@
 				(hide yes)
 			)
 		)
+		(property "partdb_id" "572"
+			(at 39.37 177.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f3982e16-e4d2-481e-bae1-c57c31d282d5")
 		)
@@ -8104,6 +8338,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "partdb_id" "568"
+			(at 41.91 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
